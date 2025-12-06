@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CapitalGains.Tests/CapitalGains.Tests.csproj" />
+  <Project Path="CapitalGains/CapitalGains.csproj" />
+</Solution>
